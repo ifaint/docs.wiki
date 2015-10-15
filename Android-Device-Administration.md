@@ -1,13 +1,13 @@
 
 ##Device Administration(设备管理) 
 IN THIS DOCUMENT 
-	.	Device Administration API Overview
-	.	How does it work?
-	.	Policies
-	.	Sample Application
-	.	Developing a Device Administration Application
-	.	Creating the manifest
-	.	Implementing the code
+* Device Administration API Overview
+* How does it work?
+* Policies
+* Sample Application
+* Developing a Device Administration Application
+* Creating the manifest
+* Implementing the code
 KEY CLASSES 
 	.	DeviceAdminReceiver
 	.	DevicePolicyManager
